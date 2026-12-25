@@ -32,16 +32,17 @@
 //}
 
 /*-----³ÌÐò3-----*/
-//#include <stdio.h>
-//int main()
-//{
-//	size_t num;
-//
-//	short s = 12;
-//	int b = 10;
-//
-//	printf("%zu\n", sizeof(s = b + 1));//2
-//	printf("s = %d\n", s);//s = 12
-//
-//	return 0;
-//}
+#include <stdio.h>
+int main()
+{
+	size_t num;
+
+	short s = 12;
+	int b = 10;
+	
+
+	printf("%zu\n", sizeof(s = b + 1));//2
+	printf("s = %d\n", s);//s = 12
+
+	return 0;
+}
