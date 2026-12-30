@@ -107,21 +107,21 @@
 //}
 
 /*-----程序5-----*/
-#include <stdio.h>
-
-int main()
-{
-    int a = 0;
-    int b = 2;
-    if (a == 1)
-    {
-        if (b == 2)
-            printf("hehe\n");
-    }
-    else
-    {
-        printf("haha\n");//最终输出：haha
-    }
-    return 0;
-}
+//#include <stdio.h>
+//
+//int main()
+//{
+//    int a = 0;
+//    int b = 2;
+//    if (a == 1)
+//    {
+//        if (b == 2)
+//            printf("hehe\n");
+//    }
+//    else
+//    {
+//        printf("haha\n");//最终输出：haha
+//    }
+//    return 0;
+//}
 
