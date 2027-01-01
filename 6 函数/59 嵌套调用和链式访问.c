@@ -39,15 +39,14 @@
 //}
 
 /*------------------------³ÌÐò2------------------------*/
-#include <stdio.h>
-
-int main()
-{
-    printf("%d", printf("%d ", printf("%d ", 43)));
-    //43 3 2
-    return 0;
-}
-
-
+//#include <stdio.h>
+//
+//int main()
+//{
+//    printf("%d", printf("%d ", printf("%d ", 43)));
+//    //43 3 2
+//    return 0;
+//}
+//Êä³ö£º43 3 2
 
 
